@@ -111,3 +111,27 @@
     - fallback-mnt-nix@repology
   licenses:
     - MIT
+- repo: vaur
+  srcname: claws-bin
+  binname: claws-bin
+  visiblename: claws-bin
+  version: 0.18.1
+  origversion: 0.18.1-1
+  status: newest
+  summary: k9s-inspired TUI for AWS resource management with vim-style navigation (prebuilt binary)
+  maintainers:
+    - hosua@aur
+  licenses:
+    - Apache-2.0
+- repo: vaur
+  srcname: claws-git
+  binname: claws-git
+  visiblename: claws-git
+  version: 0.18.0.r0.g7a0a8ea
+  origversion: 0.18.0.r0.g7a0a8ea-1
+  status: rolling
+  summary: k9s-inspired TUI for AWS resource management with vim-style navigation (git version)
+  maintainers:
+    - hosua@aur
+  licenses:
+    - Apache-2.0
